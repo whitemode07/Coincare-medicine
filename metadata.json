@@ -1,0 +1,6 @@
+{
+  "name": "CareCoin Reminders",
+  "description": "Gamified medicine reminder with local persistence, custom alarms, visual dosage tracking, and coin-based streak rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

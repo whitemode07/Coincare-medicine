@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Shadow background -->
+    <path
+        android:fillColor="#1F000000"
+        android:pathData="M54,24 A12,12 0 0,0 42,36 L42,72 A12,12 0 0,0 54,84 A12,12 0 0,0 66,72 L66,36 A12,12 0 0,0 54,24 Z" />
+    <!-- Golden highlight underpill -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M52,22 A12,12 0 0,0 40,34 L40,54 L64,54 L64,34 A12,12 0 0,0 52,22 Z" />
+    <!-- White lower pill cap -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,54 L40,70 A12,12 0 0,0 52,82 A12,12 0 0,0 64,70 L64,54 Z" />
+    <!-- Medical core cross details in teal -->
+    <path
+        android:fillColor="#0F766E"
+        android:pathData="M49,60 H55 V57 H57 V60 H63 V62 H57 V65 H55 V62 H49 Z" />
+</vector>
